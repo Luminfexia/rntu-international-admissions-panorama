@@ -1,0 +1,73 @@
+.vista { --blue: #254b9b; --navy: #15346c; }
+.vista .masthead { background: #f4f8ff; padding-top: .85rem; border: 0; }
+.vista .masthead .nav-row { border: 1px solid #d3def0; border-radius: 1.1rem; padding-inline: clamp(.75rem, 2.5vw, 1.65rem); background: #fff; }
+.vista .modern-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: min(calc(100% - 48px), 1450px);
+  min-height: clamp(540px, 51vw, 720px);
+  margin: .85rem auto 0;
+  background: linear-gradient(165deg, #d5e4fb, #f0f6ff 65%);
+  border-radius: clamp(1rem, 3vw, 2rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  justify-items: center;
+  padding: clamp(2.4rem, 5.6vw, 5.15rem) 1rem 13rem;
+}
+.vista .modern-hero::before {
+  content: "";
+  position: absolute;
+  width: min(77%, 875px);
+  aspect-ratio: 1;
+  top: 9%;
+  left: 50%;
+  translate: -50% 0;
+  z-index: -1;
+  border-radius: 50%;
+  border: 1px solid #8aaee594;
+  background: radial-gradient(circle at 48% 36%, #ffffffd9 6%, #e8f2ff76 40%, #7aabe943 64%, #a9cafa08 72%);
+  box-shadow: 0 0 0 24px #9cbef322, 0 0 0 48px #9cbef312;
+  pointer-events: none;
+}
+.vista .modern-intro { text-align: center; max-width: 760px; }
+.vista .modern-intro .location {
+  display: inline-flex;
+  padding: .33rem .78rem;
+  background: #eff5ff;
+  border: 1px solid #c4d5ef;
+  color: #23438a;
+  border-radius: 2rem;
+  margin-bottom: 1.05rem;
+}
+.vista .modern-intro h1 { max-width: 16ch; margin-inline: auto; font-size: clamp(2.15rem, calc(1.4rem + 2.6vw), 3.6rem); }
+.vista .modern-intro h1 span { color: #15346c; }
+.vista .modern-intro h1 + p { max-width: 44ch; margin-inline: auto; color: #435575; }
+.vista .modern-intro .actions { justify-content: center; }
+.vista .intro-link { margin-top: 1.1rem; }
+.vista .modern-hero-image {
+  position: absolute;
+  z-index: -2;
+  inset: auto 0 0;
+  margin: 0;
+  height: 64%;
+  border-radius: 0;
+  background: #b3cde1;
+}
+.vista .modern-hero-image img { position: absolute; inset: 0; height: 100%; width: 100%; object-position: center 52%; }
+.vista .modern-hero-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #e5effe 0, #eaf2fdf7 18%, #ebf3fabe 35%, #eaf3fd48 52%, #04183215 73%, #04183269 100%);
+}
+.vista .modern-hero-image figcaption { position: absolute; z-index: 1; right: .8rem; bottom: .75rem; background: #14294be8; border-radius: .35rem; color: #fff; padding: .42rem .68rem; }
+.vista .modern-study { margin-top: 1.65rem; }
+@media (max-width: 700px) {
+  .vista .modern-hero { width: calc(100% - 24px); min-height: 535px; padding: 2.1rem .85rem 11rem; }
+  .vista .modern-hero::before { width: 107%; top: 12%; }
+  .vista .modern-hero-image { height: 59%; }
+  .vista .modern-hero-image img { object-position: 53% center; }
+}
+
